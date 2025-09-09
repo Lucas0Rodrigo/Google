@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: center;
+  background: white;
+}
+
+/* Barra superior */
+header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
+}
+header nav {
+  display: flex;
+  align-items: center;
+}
+header a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+}
+header a:hover {
+  text-decoration: underline;
+}
+.login {
+  background-color: #0b57d0;
+  color: white;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+.app-icon {
+  width: 25px;
+  height: 25px;
+  margin-left: 10px;
+  vertical-align: middle;
+  display: inline-block;
+}
+
+/* Área central */
+main {
+  margin-top: 65px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.logo {
+  margin-bottom: 20px;
+}
+.logo img {
+  width: 400;
+  max-width: 30%;
+}
+.search-container {
+  position: relative;
+  display: inline-block;
+}
+.lupa-icon {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 25px;
+  height: 25px;
+  pointer-events: none;
+}
+.search-box {
+  width: 580px;
+  max-width: 90%;
+  padding: 3px 20px;
+  padding-left: 40px;
+  height: 35px;
+  border-radius: 30px;
+  border: 1px solid #474747;
+  font-size: 16px;
+  outline: none;
+}
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+.buttons p {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  color: #3c4043;
+  padding: 0 16px;
+  height: 36px;
+  margin: 11px 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Rodapé */
+.footer-brasil {
+  width: 100%;
+  background: #f7f8f9;
+  color: #1f1f1f;
+  padding: 15px 30px;
+  font-size: 14px;
+  text-align: left;
+  border-top: 1px solid #dadce0;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 42px; /* altura do footer */
+  z-index: 1001;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #f7f8f9;
+  border-top: 1px solid #dadce0;
+  padding: 12px 30px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+footer a {
+  margin: 0 10px;
+  color: #1f1f1f;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}

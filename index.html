@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./img/Logo-Google-G.png">
+    <title>Google</title>
+</head>
+<body>
+  <!-- Barra superior -->
+  <header>
+    <nav>
+      <a href="#">Gmail</a>
+      <a href="#">Imagens</a>
+      <a><img src="./img/icone.PNG" alt="Ícone de Aplicativos Google" class="app-icon"></a>
+      <a href="#" class="login">Fazer Login</a>
+    </nav>
+  </header>
+
+  <!-- Centro -->
+  <main>
+    <section class="logo">
+      <img src="./img/Logo.png" alt="SENAI Araras 25 anos Google" >
+    </section>
+    <article>
+      <form id="search-form" autocomplete="off">
+        <article class="search-container">
+          <img src="./img/lupa.png" alt="Lupa" class="lupa-icon">
+          <input type="text" class="search-box" id="search-box" placeholder="Pesquisar no Google" autocomplete="off"><br>
+        </article>
+        <section class="buttons">
+          <p onclick="document.getElementById('search-form').requestSubmit()">Pesquisa Google</p>
+          <p>Estou com sorte</p>
+        </section>
+      </form>
+    </article>
+  </main>
+
+  <!-- Linha "Brasil" acima do rodapé -->
+  <section class="footer-brasil">
+    Brasil
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <section>
+      <a href="#">Sobre</a>
+      <a href="#">Publicidade</a>
+      <a href="#">Negócios</a>
+      <a href="#">Como funciona a Pesquisa</a>
+    </section>
+    <article>
+      <a href="#">Privacidade</a>
+      <a href="#">Termos</a>
+      <a href="#">Configurações</a>
+    </article>
+  </footer>
+
+  <script>
+    document.getElementById('search-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const query = document.getElementById('search-box').value.trim();
+      if(query) {
+        window.location.href = 'https://www.google.com/search?q=' + encodeURIComponent(query);
+      }
+    });
+  </script>
+</body>
+</html>
